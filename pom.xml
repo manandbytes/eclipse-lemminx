@@ -28,6 +28,18 @@
 	<modules>
 		<module>org.eclipse.lemminx</module>
 	</modules>
+	<repositories>
+		<repository>
+			<id>lemminx-snapshots</id>
+			<url>https://repo.eclipse.org/content/repositories/lemminx-snapshots/</url>
+			<releases>
+				<enabled>false</enabled>
+			</releases>
+			<snapshots>
+				<enabled>true</enabled>
+			</snapshots>
+		</repository>
+	</repositories>
 	<pluginRepositories>
 		<pluginRepository>
 			<id>cbi-release</id>
